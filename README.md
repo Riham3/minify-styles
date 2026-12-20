@@ -26,3 +26,6 @@ Once a file is uploaded, its contents replace whatever is in the textarea, so ch
 Minification is lossless for valid CSS but can break code that relies on custom syntax, non-standard hacks, or legacy browser quirks. Test the output before deploying.
 
 Submit bug reports or feature requests at Riham Blogs' [Submit Feedback](https://cigarettesprettysmokes.pages.dev/feedback/).
+
+<img width="1242" height="1692" alt="IMG_5360" src="https://github.com/user-attachments/assets/9179cbb4-5242-4660-8d05-2279d5fb0b01" />
+<img width="2208" height="1096" alt="IMG_5361" src="https://github.com/user-attachments/assets/cffde9bf-aa9b-487e-add8-6ca5b12bfdae" />
